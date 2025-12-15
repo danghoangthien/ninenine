@@ -1,0 +1,7 @@
+{
+  "postgres": {
+    "synchronize": true,
+    "logging": true
+  }
+}
+

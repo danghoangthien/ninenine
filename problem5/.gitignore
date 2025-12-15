@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.sqlite
+*.sqlite-journal
+.DS_Store
+# PostgreSQL data (if running locally)
+postgres_data/
+

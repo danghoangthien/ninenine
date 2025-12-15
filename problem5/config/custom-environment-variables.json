@@ -1,0 +1,52 @@
+{
+  "NODE_ENV": "NODE_ENV",
+  "server": {
+    "port": "PORT"
+  },
+  "postgres": {
+    "host": "DB_HOST",
+    "port": "DB_PORT",
+    "database": "DB_NAME",
+    "user": "DB_USER",
+    "password": "DB_PASSWORD",
+    "synchronize": "DB_SYNCHRONIZE",
+    "logging": "DB_LOGGING",
+    "pool": {
+      "max": "DB_POOL_MAX",
+      "min": "DB_POOL_MIN",
+      "idleTimeoutMillis": "DB_POOL_IDLE_TIMEOUT",
+      "connectionTimeoutMillis": "DB_POOL_CONNECTION_TIMEOUT"
+    }
+  },
+  "redis": {
+    "enabled": "REDIS_ENABLED",
+    "host": "REDIS_HOST",
+    "port": "REDIS_PORT",
+    "password": "REDIS_PASSWORD",
+    "ttl": "REDIS_TTL",
+    "pool": {
+      "maxConnections": "REDIS_MAX_CONNECTIONS",
+      "maxRetriesPerRequest": "REDIS_MAX_RETRIES_PER_REQUEST",
+      "retryStrategy": {
+        "enabled": "REDIS_RETRY_STRATEGY_ENABLED",
+        "maxDelay": "REDIS_RETRY_MAX_DELAY"
+      },
+      "lazyConnect": "REDIS_LAZY_CONNECT",
+      "keepAlive": "REDIS_KEEP_ALIVE",
+      "connectTimeout": "REDIS_CONNECT_TIMEOUT",
+      "commandTimeout": "REDIS_COMMAND_TIMEOUT"
+    }
+  },
+  "rateLimit": {
+    "enabled": "RATE_LIMIT_ENABLED",
+    "windowMs": "RATE_LIMIT_WINDOW_MS",
+    "max": "RATE_LIMIT_MAX",
+    "authWindowMs": "RATE_LIMIT_AUTH_WINDOW_MS",
+    "authMax": "RATE_LIMIT_AUTH_MAX"
+  },
+  "jwt": {
+    "secret": "JWT_SECRET",
+    "expiresIn": "JWT_EXPIRES_IN"
+  }
+}
+

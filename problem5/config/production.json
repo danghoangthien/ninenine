@@ -1,0 +1,7 @@
+{
+  "postgres": {
+    "synchronize": false,
+    "logging": false
+  }
+}
+
